@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background: #050b14;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: relative;
+  width: 400px;
+  
+}
+
+#shield-img {
+  width: 100%;
+  display: block;
+}
+
+#particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
